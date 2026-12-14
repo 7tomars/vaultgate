@@ -70,7 +70,8 @@ Warnings that matter:
 1. Claim free test credits + a developer key (shown once): https://www.terminal3.io/claim-page
 2. `git clone https://github.com/7tomars/vaultgate && cd vaultgate && npm install`
 3. Edit the profile in `src/betaStore.ts` to your own limits.
-4. `export T3N_API_KEY="0x..."` (your key — never share it) and run `npx tsx src/betaStore.ts`
+4. `export T3N_API_KEY="0x..."` (your key, your terminal — never share it)
+5. `npx tsx src/betaStore.ts`
 
 That seals your profile in the VaultGate TEE contract and grants the VaultGate
 Checker agent (`did:t3n:9d2f27b3b87e1c6b38f999f7b528b19d5ab16a93`) exactly one
