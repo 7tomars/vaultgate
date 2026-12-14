@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@terminal3/t3n-sdk": "latest"
+  },
+  "description": "VaultGate \u2014 Private Portfolio Risk Checker on Terminal 3 (T3N). Users seal a private risk profile in a TEE vault; the agent may only ask yes/no check questions and never sees raw data.",
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "vaultgate-t3n",
+  "private": true,
+  "scripts": {
+    "auth": "tsx src/auth.ts",
+    "card": "tsx src/agentCard.ts",
+    "check": "tsx src/vaultCheck.ts",
+    "quickstart": "tsx src/quickstart.ts",
+    "typecheck": "tsc --noEmit",
+    "cli": "tsx src/cli.ts"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
