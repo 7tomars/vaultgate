@@ -65,6 +65,19 @@ Warnings that matter:
   organisation admin can create/fund agents.
 - Never derive or hard-code a DID. Always read `did.value` / `t3n whoami`.
 
+## Try it as a beta user (your own key, your own DID)
+
+1. Claim free test credits + a developer key (shown once): https://www.terminal3.io/claim-page
+2. `git clone https://github.com/7tomars/vaultgate && cd vaultgate && npm install`
+3. Edit the profile in `src/betaStore.ts` to your own limits.
+4. `export T3N_API_KEY="0x..."` (your key — never share it) and run `npx tsx src/betaStore.ts`
+
+That seals your profile in the VaultGate TEE contract and grants the VaultGate
+Checker agent (`did:t3n:9d2f27b3b87e1c6b38f999f7b528b19d5ab16a93`) exactly one
+function: `check`. It can ask yes/no questions; it never sees your values.
+Send the team your DID and they will run a check against public market facts
+for you. Feedback welcome.
+
 ## Docs (primary sources)
 
 - Quickstart: https://docs.terminal3.io/developers/adk/get-started/quickstart
@@ -76,4 +89,4 @@ Warnings that matter:
 
 ## License
 
-Draft — to be set before the public submission repo is created.
+MIT (contract adapted from Terminal-3/agent-vault-starter, Apache-2.0 — see contracts/vaultgate/LICENSE).
